@@ -38,22 +38,24 @@ Seluruh komunikasi dilakukan terhadap server **Biteship API** (`https://api.bite
 
 ## Struktur Direktori
 
-- `biteship_logistik/`
-  - `.env` — Variabel environment lokal (diabaikan oleh Git).
-  - `.env.example` — Template konfigurasi environment untuk repositori.
-  - `pubspec.yaml` — Konfigurasi dependensi dan aset proyek.
-  - `lib/`
-    - `main.dart` — Entry point, inisialisasi dotenv dan `ChangeNotifierProvider`.
-    - `models/`
-      - `area_model.dart` — Model data wilayah (kecamatan, kota, dan kode pos).
-      - `rate_model.dart` — Model tarif dan layanan kurir.
-      - `order_model.dart` — Model respons pembuatan order dan nomor resi.
-    - `services/`
-      - `biteship_service.dart` — Implementasi HTTP `GET` dan `POST` ke Biteship API.
-    - `providers/`
-      - `logistik_provider.dart` — Logika bisnis dan state management menggunakan `ChangeNotifier`.
-    - `pages/`
-      - `logistik_page.dart` — Antarmuka utama, pencarian wilayah, dan formulir resi.
+```text
+biteship_logistik/
+├── .env                           # Variabel environment lokal
+├── .env.example                   # Template konfigurasi environment
+├── pubspec.yaml                   # Konfigurasi dependensi dan aset proyek
+└── lib/
+    ├── main.dart                  # Entry point dan konfigurasi aplikasi
+    ├── models/
+    │   ├── area_model.dart        # Model data wilayah
+    │   ├── rate_model.dart        # Model tarif dan layanan kurir
+    │   └── order_model.dart       # Model respons order dan nomor resi
+    ├── services/
+    │   └── biteship_service.dart  # Implementasi HTTP GET dan POST
+    ├── providers/
+    │   └── logistik_provider.dart # State management ChangeNotifier
+    └── pages/
+        └── logistik_page.dart     # Antarmuka utama dan formulir resi
+```
 
 ---
 
